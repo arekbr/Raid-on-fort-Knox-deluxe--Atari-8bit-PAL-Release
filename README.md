@@ -2,7 +2,7 @@
 
 **Deluxe Edition 1.0 for Atari XL/XE · PAL · 64 KB · One player**
 
-[Download the game and player guide](https://github.com/arekbr/Raid-on-fort-Knox-deluxe--Atari-8bit-PAL-Release/raw/refs/heads/main/release/raid-on-fort-knox-atari-deluxe-1.0.zip) · [Read the guide](PLAY.txt)
+[**Download the game**](release/raid-on-fort-knox-atari-deluxe-1.0.zip?raw=1) · [Player guide](PLAY.txt) · [SHA-256](release/SHA256SUMS)
 
 The guards speed up the moment you take a gold bar. Pick your escape
 route first, then make a run for the dollar sign at the top of the shaft.
@@ -95,8 +95,8 @@ containing your `ATARIXL.ROM`. If you already have the 5.2.0 shared
 library, set `LIBATARI800` to its path and skip `make emulator`.
 
 `make release` runs `make check` and writes the player ZIP and
-`SHA256SUMS` to `build/`. The SHA-256 digest of the 1.0 download is
-`986d5c48bd8d287ee5594c5d7ffb13e74d461353fa018c0c6b013111de6d6e44`.
+`SHA256SUMS` to `build/`. The digest of the 1.0 download is in
+[release/SHA256SUMS](release/SHA256SUMS).
 
 ## Credits
 
@@ -114,3 +114,11 @@ of Einar Saukas's ZX0 format. The player ZIP includes the
 [Boost Software License 1.0](licenses/BSL-1.0.txt).
 
 Hold **C** on the title screen to keep the [credits](docs/credits.png) scrolling.
+
+## License
+
+Our own code in this repository is available under the [MIT License](LICENSE). That covers the source, tools, tests and build files.
+
+The license does not cover the Raid on Fort Knox name, graphics, sound or maze data, including the copies in `assets`, the player ZIP and the screenshots. Rights in the original game belong to their owners. Original game (C) Commodore 1982. This is a free fan-made port, not affiliated with or endorsed by Commodore.
+
+Oscar64, the Atari XL/XE library and the ZX0 decoder in `src/dx_zx0.c` and `src/dx_zx0.h` keep their own licenses: [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt) and [licenses/BSL-1.0.txt](licenses/BSL-1.0.txt).
