@@ -1,0 +1,73 @@
+RAID ON FORT KNOX
+Deluxe Edition 1.0 for Atari XL/XE
+PAL | 64 KB RAM | One player
+
+THE HEIST
+
+Three vaults stand between you and the next maze. Take the gold to the
+dollar sign at the top of the shaft, one bar at a time. Plan a way back
+before you pick up a bar. The guards get faster as soon as you take it.
+
+GETTING STARTED
+
+Load Raid-on-Fort-Knox-Deluxe.xex on a PAL Atari XL/XE with at least
+64 KB of RAM. Use a loader that runs INIT segments during loading. For
+a loader that expects an 8.3 filename, rename the file to ROFKDX.XEX.
+
+In an emulator, choose a PAL 800XL or 65XE with BASIC off. Atari800 maps
+the START button to F4. You can also launch the game from a terminal.
+
+    atari800 -xl -pal -nobasic -run Raid-on-Fort-Knox-Deluxe.xex
+
+CONTROLS
+
+Choose a level    Space cycles through starting levels 1 to 4
+Start a game      START or Fire on a joystick in port 1, even in the demo
+Read credits      Hold C on the title screen to keep the text scrolling
+Toggle the bass   M
+Move              Joystick in port 1 or the following keys
+
+                         P  up
+                left  L     ;  right
+                         .  down
+
+YOUR FIRST RUN
+
+Start on level 1. Head down the shaft on the right, take the first
+left and find a way into one of the three vaults. Your thief keeps
+moving. Hold the next direction just before reaching a junction.
+
+Walk into the gold to pick up a bar. Return to the shaft and keep
+moving up towards the dollar sign. Each unit left on the time bar
+earns one point. You can still deliver the gold when time runs out,
+but you lose the time bonus.
+
+You start with three lives and earn an extra life at 1,000 points.
+Clear all three vaults for a bonus of 100 points per guard. There
+are four maze layouts and up to three guards. LEVEL shows the
+difficulty you chose at the start.
+
+HIGH SCORES
+
+Release the button before entering your initials. Use up and down
+to choose a letter. Press Fire, Space or START to accept it. Move
+left to go back one position. The same movement keys work here.
+
+After the third letter, the table shows your place. The five best
+scores stay in memory until you restart the program.
+
+CREDITS
+
+Original VIC-20 game developed by John Moynihan.
+Original game (C) Commodore 1982.
+
+Built with Oscar64 by drmortalwombat and contributors.
+The port uses the Oscar64 Atari XL/XE library.
+See GPL-3.0.txt for the license supplied with both projects.
+
+The Atari edition builds on the C64 Deluxe version.
+ZX0 format by Einar Saukas. The decoder adapts John Brandwood's
+6502 code (2021). See BSL-1.0.txt for the Boost Software License.
+
+Source code and build instructions
+https://github.com/arekbr/Raid-on-fort-Knox-deluxe--Atari-8bit-PAL-Release
